@@ -4,10 +4,10 @@ Nama: M Ekhzan Asy Syaukanie Ahza
 NIM: 2607035
 Kelas: Sistem Informasi A
 
-#Tujuan
+# Tujuan
 Menggunakan CLI untuk operasi berkas dan navigasi.
 
-##Struktur Folder
+## Struktur Folder
 - dokumen: berkas latihan awal
 - data: salinan bekas
 - arsip: berkas yang dipindahkan
